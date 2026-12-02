@@ -38,9 +38,6 @@ import eucalyptusSaisonImage from "../images/season-beer/eucalyptus_saison.webp"
 import firstLightImage from "../images/strong-series-2026/first-light.webp";
 import warmDawnImage from "../images/strong-series-2026/warm-dawn.webp";
 import orangeApiaryImage from "../images/strong-series-2026/orange-apiary.webp";
-import sunreachImage from "../images/season-beer/sunreach.webp";
-import berryfallImage from "../images/season-beer/barryfall.webp";
-import dawnbreathImage from "../images/season-beer/dawnbreath.webp";
 import scarletDriftImage from "../images/season-beer/scarlet-drift.webp"
 import silverThreadImage from "../images/season-beer/silver-thread.webp";
 import blackRainImage from "../images/season-beer/black-rain.webp";
@@ -102,7 +99,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.33л",
         price: "350",
-        remaining: "остаток: 5 шт."
+        remaining: "остаток: 3 шт."
       }
     ],
     imageUrl: firstLightImage
@@ -121,7 +118,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.33л",
         price: "350",
-        remaining: "остаток: 11 шт."
+        remaining: "остаток: 9 шт."
       }
     ],
     imageUrl: warmDawnImage
@@ -140,7 +137,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.33л",
         price: "350",
-        remaining: "остаток: 28 шт."
+        remaining: "остаток: 26 шт."
       }
     ],
     imageUrl: orangeApiaryImage
@@ -164,7 +161,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "300",
-        remaining: "остаток: 20 шт."
+        remaining: "остаток: 18 шт."
       }
     ],
     imageUrl: amricanSaisonImage
@@ -183,7 +180,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "290",
-        remaining: "остаток: 8 шт."
+        remaining: "остаток: 6 шт."
       }
     ],
     imageUrl: spruceSaisonImage
@@ -202,7 +199,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "310",
-        remaining: "остаток: 4 шт."
+        remaining: "остаток: 2 шт."
       }
     ],
     imageUrl: raspberrySaisonImage
@@ -221,67 +218,10 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "300",
-        remaining: "остаток: 4 шт."
+        remaining: "остаток: 2 шт."
       }
     ],
     imageUrl: eucalyptusSaisonImage
-  },
-  {
-    category: "SEASON BEER",
-    name: "Sunreach",
-    style: "Wild Gruit",
-    untappdUrl: "https://untappd.com/b/paranoid-brewery-sunreach/7650608",
-    og: "13.7%",
-    abv: "5.4",
-    ibu: "35",
-    description: "Лето — это когда трава выше головы, а солнце не садится до полуночи. Мы собрали всё, что цветёт в самый долгий день: золотолистник, багульник, чагу и полынь. Никакого хмеля — только то, что даёт земля. Но земля не всегда добрая: этот грюйт вышел диким. В аромате — сухая трава, смола, полынная горчинка и что-то кислое, почти лесное. На вкус — терпкий, с кислинкой, которая не режет, а бодрит, и с горьким, пряным финалом, который держится долго. Пей, пока свет не ушёл. Потом будет осень.",
-    bottlingDate: "28.10.2026",
-    variants: [
-      {
-        volume: "0.45л",
-        price: "320",
-        remaining: "остаток: 1 шт."
-      }
-    ],
-    imageUrl: sunreachImage
-  },
-  {
-    category: "SEASON BEER",
-    name: "Berryfall",
-    style: "Wild Gruit with Elderberry and St. John's Wort",
-    untappdUrl: "https://untappd.com/b/paranoid-brewery-berryfall/7650610",
-    og: "13.7%",
-    abv: "5.4",
-    ibu: "35",
-    description: "Бузина чернеет первой. Зверобой ещё держит жёлтые цветы, но уже чувствует холод. Это грюйт для тех, кто знает: осень — не конец, а сбор. При розливе мы добавили отвар из бузины и зверобоя — он вплёлся в дикое тело, усиливая ягоду и траву. В аромате — тёмные ягоды, полынная горчинка и что-то лесное, кислое. На вкус — терпкий, ягодный, с мягкой кислинкой и травяным финалом. Глоток — и ты слышишь, как падают ягоды.",
-    bottlingDate: "28.10.2026",
-    variants: [
-      {
-        volume: "0.45л",
-        price: "320",
-        remaining: "остаток: 3 шт."
-      }
-    ],
-    imageUrl: berryfallImage
-  },
-  {
-    category: "SEASON BEER",
-    name: "Dawnbreath",
-    style: "Gruit with Coltsfoot and Chamomile",
-    untappdUrl: "https://untappd.com/b/paranoid-brewery-dawnbreath/7656938",
-    og: "13.7%",
-    abv: "5.4",
-    ibu: "35",
-    description: "Мать-и-мачеха пробивается первой — там, где ещё лежит снег. Ромашка ждёт своего часа. Это грюйт о начале: лёгкий, свежий, с травяной горчинкой, которая не режет, а будит. В аромате — свежая зелень и ромашковый цвет. На вкус — мягкий, цветочный, с деликатной горчинкой и кислинкой. Первый глоток — как первый вдох после долгой зимы. Второй — как рассвет, который наконец наступил.",
-    bottlingDate: "30.10.2026",
-    variants: [
-      {
-        volume: "0.45л",
-        price: "320",
-        remaining: "остаток: 3 шт."
-      }
-    ],
-    imageUrl: dawnbreathImage
   },
   {
     category: "SEASON BEER",
@@ -297,7 +237,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "330",
-        remaining: "остаток: 28 шт."
+        remaining: "остаток: 26 шт."
       }
     ],
     imageUrl: scarletDriftImage
@@ -316,7 +256,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "330",
-        remaining: "остаток: 23 шт."
+        remaining: "остаток: 21 шт."
       }
     ],
     imageUrl: silverThreadImage
@@ -335,7 +275,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "330",
-        remaining: "остаток: 27 шт."
+        remaining: "остаток: 25 шт."
       }
     ],
     imageUrl: blackRainImage
@@ -354,7 +294,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "330",
-        remaining: "остаток: 29 шт."
+        remaining: "остаток: 27 шт."
       }
     ],
     imageUrl: squallImage
@@ -373,7 +313,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "320",
-        remaining: "остаток: 14 шт."
+        remaining: "остаток: 12 шт."
       }
     ],
     imageUrl: curryImage
@@ -392,7 +332,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "320",
-        remaining: "остаток: 17 шт."
+        remaining: "остаток: 15 шт."
       }
     ],
     imageUrl: curryHeImage
@@ -411,7 +351,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "320",
-        remaining: "остаток: 10 шт."
+        remaining: "остаток: 8 шт."
       }
     ],
     imageUrl: tomYumImage
@@ -430,7 +370,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "320",
-        remaining: "остаток: 10 шт."
+        remaining: "остаток: 8 шт."
       }
     ],
     imageUrl: tomYumHeImage
@@ -752,7 +692,7 @@ export const beerData: Product[] = generateIds([
         volume: "0.25л",
         price: "770",
         packaging: ["воск"],
-        remaining: "остаток: 8 шт."
+        remaining: "остаток: 7 шт."
       },
     ],
     imageUrl: sunrootImage
@@ -1066,7 +1006,7 @@ export const sauceData: Product[] = generateIds([
       {
         volume: "0.2л",
         price: "600",
-        remaining: "остаток: 7 шт."
+        remaining: "остаток: 5 шт."
       }
     ],
     imageUrl: pumpkinPyreImage
@@ -1082,7 +1022,7 @@ export const sauceData: Product[] = generateIds([
       {
         volume: "0.2л",
         price: "500",
-        remaining: "остаток: 17 шт."
+        remaining: "остаток: 15 шт."
       }
     ],
     imageUrl: gildedStingImage
