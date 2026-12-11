@@ -137,7 +137,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.33л",
         price: "350",
-        remaining: "остаток: 26 шт."
+        remaining: "остаток: 25 шт."
       }
     ],
     imageUrl: orangeApiaryImage
@@ -161,7 +161,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "300",
-        remaining: "остаток: 18 шт."
+        remaining: "остаток: 16 шт."
       }
     ],
     imageUrl: amricanSaisonImage
@@ -180,7 +180,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "290",
-        remaining: "остаток: 6 шт."
+        remaining: "остаток: 5 шт."
       }
     ],
     imageUrl: spruceSaisonImage
@@ -199,7 +199,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "310",
-        remaining: "остаток: 2 шт."
+        remaining: "остаток: 1 шт."
       }
     ],
     imageUrl: raspberrySaisonImage
@@ -218,7 +218,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "300",
-        remaining: "остаток: 2 шт."
+        remaining: "остаток: 1 шт."
       }
     ],
     imageUrl: eucalyptusSaisonImage
@@ -256,7 +256,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "330",
-        remaining: "остаток: 21 шт."
+        remaining: "остаток: 20 шт."
       }
     ],
     imageUrl: silverThreadImage
@@ -632,7 +632,7 @@ export const beerData: Product[] = generateIds([
         volume: "0.25л",
         price: "750",
         packaging: ["воск"],
-        remaining: "остаток: 11 шт."
+        remaining: "остаток: 10 шт."
       },
     ],
     imageUrl: nightwatchImage
@@ -893,7 +893,7 @@ export const beerData: Product[] = generateIds([
         volume: "0.25л",
         price: "470",
         packaging: ["воск"],
-        remaining: "остаток: 12 шт."
+        remaining: "остаток: 11 шт."
       },
     ],
     imageUrl: pomegranateCardamonImage
@@ -954,7 +954,7 @@ export const beerData: Product[] = generateIds([
         volume: "0.25л",
         packaging: ["воск"],
         price: "400",
-        remaining: "остаток: 5 шт."
+        remaining: "остаток: 4 шт."
       },
     ],
     imageUrl: frozenImage
