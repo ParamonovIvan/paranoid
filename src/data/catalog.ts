@@ -33,7 +33,6 @@ import bsaImage from "../images/strong-series-2026/bsa.webp";
 import botanicalImage from "../images/pepper-sauces/botanical.webp";
 import amricanSaisonImage from "../images/season-beer/american_saison.webp";
 import spruceSaisonImage from "../images/season-beer/spruce_saison.webp";
-import raspberrySaisonImage from "../images/season-beer/raspberry_saison.webp";
 import eucalyptusSaisonImage from "../images/season-beer/eucalyptus_saison.webp";
 import firstLightImage from "../images/strong-series-2026/first-light.webp";
 import warmDawnImage from "../images/strong-series-2026/warm-dawn.webp";
@@ -137,7 +136,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.33л",
         price: "350",
-        remaining: "остаток: 25 шт."
+        remaining: "остаток: 24 шт."
       }
     ],
     imageUrl: orangeApiaryImage
@@ -184,25 +183,6 @@ export const beerData: Product[] = generateIds([
       }
     ],
     imageUrl: spruceSaisonImage
-  },
-  {
-    category: "SEASON BEER",
-    name: "Totem Root",
-    style: "Saison with Raspberry and Ginger",
-    untappdUrl: "https://untappd.com/b/paranoid-brewery-totem-root/7219071",
-    og: "15.0%",
-    abv: "7.2",
-    ibu: "50",
-    description: "Медведь знает, где малина, и он знает, где имбирь. Он не спешит — копает лапой землю и достаёт корни, которые пахнут теплом и огнём. Не ищи в этом сэзоне сладкую сказку. В нём есть острота, которая не бьёт, а пробуждает. Есть ягода, которая не приторна, а честна. И есть земля, которая держит всё вместе. В бокале — прозрачный розовый свет. Тело лёгкое, почти невесомое, а горечь — сухая, тонизирующая, как у хорошего биттера. Малина даёт не сладость, а ягодную искру, имбирь — тёплый укус на выдохе. Освежает, как первый глоток тоника в жаркий день.",
-    bottlingDate: "11.10.2026",
-    variants: [
-      {
-        volume: "0.45л",
-        price: "310",
-        remaining: "остаток: 1 шт."
-      }
-    ],
-    imageUrl: raspberrySaisonImage
   },
   {
     category: "SEASON BEER",
@@ -256,7 +236,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "330",
-        remaining: "остаток: 20 шт."
+        remaining: "остаток: 19 шт."
       }
     ],
     imageUrl: silverThreadImage
@@ -1022,7 +1002,7 @@ export const sauceData: Product[] = generateIds([
       {
         volume: "0.2л",
         price: "500",
-        remaining: "остаток: 15 шт."
+        remaining: "остаток: 14 шт."
       }
     ],
     imageUrl: gildedStingImage
