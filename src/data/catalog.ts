@@ -47,6 +47,7 @@ import curryHeImage from "../images/season-beer/curry-he.webp";
 import tomYumImage from "../images/season-beer/tom-yum.webp";
 import tomYumHeImage from "../images/season-beer/tom-yum-he.webp";
 import gildedStingImage from "../images/pepper-sauces/golden-sting.webp";
+import smokedAleImage from "../images/season-beer/smoked-ale.webp";
 
 let globalIdCounter = 1;
 
@@ -354,6 +355,25 @@ export const beerData: Product[] = generateIds([
       }
     ],
     imageUrl: tomYumHeImage
+  },
+  {
+    category: "SEASON BEER",
+    name: "Smoked Ale",
+    style: "Smoked Beer",
+    untappdUrl: "https://untappd.com/b/paranoid-brewery-smoked-ale-2026/7731821",
+    og: "19.0%",
+    abv: "8.5",
+    ibu: "20",
+    description: "Дым без огня. Копчёный солод даёт мягкую, почти древесную дымку — не костёр, а угли, которые уже прогорели и отдают последним теплом. Тело лёгкое, сухое, алкоголь не бьет, а только немного греет — спрятанный за дымом и солодовой сухостью. Хмель на втором плане: лёгкая горчинка, которая держит баланс и не даёт копчёности стать навязчивой. Пьётся обманчиво легко — и в этом главная ловушка.",
+    bottlingDate: "10.12.2026",
+    variants: [
+      {
+        volume: "0.45л",
+        price: "310",
+        remaining: "остаток: 25 шт."
+      }
+    ],
+    imageUrl: smokedAleImage
   },
 
   // 8TH BIRTHDAY
