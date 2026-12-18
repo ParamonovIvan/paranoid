@@ -48,6 +48,7 @@ import tomYumImage from "../images/season-beer/tom-yum.webp";
 import tomYumHeImage from "../images/season-beer/tom-yum-he.webp";
 import gildedStingImage from "../images/pepper-sauces/golden-sting.webp";
 import smokedAleImage from "../images/season-beer/smoked-ale.webp";
+import indigoThornImage from "../images/pepper-sauces/indigo-thorn.webp";
 
 let globalIdCounter = 1;
 
@@ -1026,6 +1027,22 @@ export const sauceData: Product[] = generateIds([
       }
     ],
     imageUrl: gildedStingImage
+  },
+  {
+    category: "PEPPER SAUCES",
+    name: "Indigo Thorn",
+    style: "Honeysuckle & Yellow Datil Pepper Sauce",
+    spiciness: "4/10",
+    description: "Колючий характер в ягодной оболочке: вначале — холодок чащи, сухая ягодная кислинка и лёгкая смолистая горчинка, будто раздавили горсть диких ягод на морозе. Потом в дело вступает жёлтый Датил — собирает всё в плотный, фруктово-пряный импульс и оставляет тёплый, слегка терпкий след на нёбе, не сжигая рецепторы в ноль. Состав: яблочный уксус, вода, морская соль, красный болгарский перец (ферментированный), лук репчатый, чеснок, пюре жимолости, перец острый жёлтый Датил молотый, чёрный перец молотый, молотый кориандр, корица, тростниковый сахар, ксантановая камедь.",
+    bottlingDate: "17.12.2026",
+    variants: [
+      {
+        volume: "0.2л",
+        price: "500",
+        remaining: "остаток: 13 шт."
+      }
+    ],
+    imageUrl: indigoThornImage
   },
 ]);
 
