@@ -276,7 +276,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "330",
-        remaining: "остаток: 27 шт."
+        remaining: "остаток: 25 шт."
       }
     ],
     imageUrl: squallImage
@@ -371,7 +371,7 @@ export const beerData: Product[] = generateIds([
       {
         volume: "0.45л",
         price: "310",
-        remaining: "остаток: 25 шт."
+        remaining: "остаток: 23 шт."
       }
     ],
     imageUrl: smokedAleImage
@@ -533,7 +533,7 @@ export const beerData: Product[] = generateIds([
         volume: "0.25л",
         price: "750",
         packaging: ["воск"],
-        remaining: "остаток: 9 шт."
+        remaining: "остаток: 8 шт."
       },
     ],
     imageUrl: glintwoodImage
@@ -794,7 +794,7 @@ export const beerData: Product[] = generateIds([
         volume: "0.25л",
         price: "450",
         packaging: ["воск"],
-        remaining: "остаток: 17 шт."
+        remaining: "остаток: 15 шт."
       },
     ],
     imageUrl: appleImage
@@ -814,7 +814,7 @@ export const beerData: Product[] = generateIds([
         volume: "0.25л",
         price: "470",
         packaging: ["воск"],
-        remaining: "остаток: 12 шт."
+        remaining: "остаток: 10 шт."
       },
     ],
     imageUrl: appleNutmegImage
